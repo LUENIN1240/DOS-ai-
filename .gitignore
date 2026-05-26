@@ -1,0 +1,23 @@
+node_modules/
+dist/
+music/
+cache/
+.env
+*.log
+npm-debug.log*
+
+# Private local assets. Open-source users can provide their own.
+public/dos.jpg
+public/ayase.jpg
+public/dos.ico
+
+# Local handoff / machine-specific notes
+PACKAGE-HANDOFF.md
+add_music.py
+add_music.bat
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
